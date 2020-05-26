@@ -1,5 +1,5 @@
 ***
-**Przykład zastosowania [elektronicznego indeksu do słownika Lindego](Home.md)**
+**Przykład zastosowania [elektronicznego indeksu do słownika Lindego](Home)**
 ***
 
 
