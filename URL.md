@@ -1,9 +1,9 @@
 **Janusz S. Bień: Elektroniczny indeks do słownika Lindego (wersja wstępna)**
 * * *
 
-* [Powrót do strony głównej](Home.md)
-* [Powrót do strony poprzedniej](full_entry.md)
-* [Przejście do strony następnej](comment.md)
+* [Powrót do strony głównej](Home)
+* [Powrót do strony poprzedniej](full_entry)
+* [Przejście do strony następnej](comment)
 
 ***
 **Opis adresów**
@@ -17,6 +17,9 @@ Pierwsza wersja indeksu została sporządzona dla udostępnionych w 2010
 r. tzw. starych skanów, których jakość niestety nie była
 zadowalająca. W październiku 2016 r. został udostępniony indeks do
 tzw. nowych skanów; nazwa indeksu zaczyna się od napisu `Linde600dpi`.
+
+Od tego czasu adresy dygitalizacji uległy zmianie, nalezy je
+odpowiednio uaktualnić.
 
 Aktualnie wszelkie poprawki są nanoszone tylko na indeks do nowych
 skanów.
@@ -46,11 +49,10 @@ więc traktowana jako wzorcowa. Najwygodniej ją uruchamiać za
 pośrednictwem programu [djview4poliqarp](djview4poliqarp), nie trzeba
 wtedy ręcznie wpisywać adresu dokumentu.
 
-Dla MS Windows dostępna jest przeglądarka
-[DjVu Browser Plug-in](https://www.cuminas.jp/en/downloads/),
-której podstawowym przeznaczeniem jest właśnie funkcjonowanie jako
-wtyczka przeglądarek WWW; nie jest niestety w pełni zgodna z djview4.
-Można ją pobrać m.in. ze strony [djvu.pl](http://djvu.pl/download.php).
+Dla MS Windows dostępna jest przeglądarka [DjVu Browser
+Plug-in](https://www.cuminas.jp/en/downloads/); nie jest niestety w
+pełni zgodna z djview4.  Różne wersje przeglądarki dostępne są również
+na stronie [djvu.pl](http://djvu.pl/download.php).
 
 Oczywiście w razie potrzeby można korzystać również z innych
 przeglądarek.
@@ -107,6 +109,6 @@ Pewna liczba haseł ma adresy utworzone ręcznie za pomocą programu
 pomyłki niestety nie są wykluczone.
 
 ***
-* [Powrót do strony głównej](Home.md)
-* [Powrót do strony poprzedniej](full_entry.md)
-* [Przejście do strony następnej](comment.md)
+* [Powrót do strony głównej](Home)
+* [Powrót do strony poprzedniej](full_entry)
+* [Przejście do strony następnej](comment)
