@@ -36,20 +36,18 @@ np. wyświetlić tzw. konspekt (ang. *outline*) lub tylko tekst ukryty.
 ![Zrzut ekranu djview4poliqarp](djview-poliqarp-index.png)
 "Program  *djview4poliqarp* - Wyszukiwania za pomocą kwerendy i indeksu, wybór
  pliku z indeksem po kliknięciu na ikonę klucza narzędziowego")
-Program  *djview4poliqarp* - Wyszukiwania za pomocą kwerendy i indeksu, wybór
- pliku z indeksem po kliknięciu na ikonę klucza narzędziowego
 
-![Zrzut ekranu djview4poliqarp](https://bitbucket.org/jsbien/ilindecsv/wiki/djview4poliqarp-poprawa.png)
+![Zrzut ekranu djview4poliqarp](djview4poliqarp-poprawa.png)
 Program
  *djview4poliqarp* - Poprawianie lub uzupełnianie indeksu przez zaznaczenie odpowiedniego fragmentu słownika
 
-![Zrzut ekranu djview4poliqarp](https://bitbucket.org/jsbien/ilindecsv/wiki/djview4poliqarp-parametry.png)
+![Zrzut ekranu djview4poliqarp](djview4poliqarp-parametry.png)
 
 Program
  *djview4poliqarp* - Ustawienie parametrów wyszukiwania i wybór pliku
  z indeksem dla konkretnego korpusu
 
-![Zrzut ekranu djview4poliqarp](https://bitbucket.org/jsbien/ilindecsv/wiki/djview4poliqarp-ustawienia.png)
+![Zrzut ekranu djview4poliqarp](djview4poliqarp-ustawienia.png)
 
 Program
  *djview4poliqarp* - Ustawienie języka interfejsu i innych parametrów niezależnych od konkretnych korpusów
