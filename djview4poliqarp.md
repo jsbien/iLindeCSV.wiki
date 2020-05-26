@@ -1,7 +1,7 @@
 **Janusz S. Bień: Elektroniczny indeks do słownika Lindego (druga wersja wstępna)**
 * * *
 
-* [Powrót do strony głównej](Home.md)
+* [Powrót do strony głównej](Home)
 
 ***
 **djview4poliqarp**
@@ -12,29 +12,28 @@ Program `djview4poliqarp` jest dostępny w repozytorium
  na zasadach Powszechnej Licencji Publicznej GNU i nadaje się do
  wykorzystania na wszystkich najważniejszych platformach sprzętowych:
 
-* **MS Windows**: instalator do pobrania pod adresem
+* **MS Windows**: program do pobrania pod adresem
   [https://bitbucket.org/mrudolf/djview-poliqarp/downloads](https://bitbucket.org/mrudolf/djview-poliqarp/downloads). Ewentualne
   problemy należy zgłaszać autorowi programu jako ["issues"][https://bitbucket.org/mrudolf/djview-poliqarp/issues]
-* **GNU/Linux**: aktualnie niezbędna jest samodzielna kompilacja ze
-  [źródeł](https://bitbucket.org/mrudolf/djview-poliqarp/downloads)
-  zgodnie z
-  [instrukcją](https://bitbucket.org/jsbien/ndt/wiki/d_djview4p);
-  wiadomo, że program działa bez problemu m.in. w systemie Debian
-  stretch (testing). Gotowe pakiety dla poszczególnych dystrybucji i
-  architektur mogą być udostępnione, jeśli przygotują je użytkownicy.
+* **GNU/Linux**: dostępny pakiet dla stabilnej 64-bitowej wersji
+  Debiana (buster) dla architektury amd64; na inne platformy niezbędna
+  jest samodzielna kompilacja ze
+  [źródeł](https://bitbucket.org/mrudolf/djview-poliqarp/).  Gotowe
+  pakiety dla poszczególnych dystrybucji i architektur mogą być
+  udostępnione, jeśli przygotują je użytkownicy.
 * **Macintosh**: ze względów formalnych (brak uprawnień autora programu do cyfrowego
   podpisywania pakietów) użytkownicy muszą program kompilować
   samodzielnie; w razie zgłoszenia takiej potrzeby zostanie
   przygotowana odpowiednia instrukcja.
 
 Zwięzły opis programu jest dostępny
-[tutaj](http://bc.klf.uw.edu.pl/380/). Warto pamiętać, że kliknięcie
+[tutaj](https://github.com/jsbien/ndt/wiki/doc/djview4poliqarp_pl.pdf). Warto pamiętać, że kliknięcie
 środkowym klawiszem myszy na tekst w bocznym panelu uruchamia nowy
 egzemplarz djview4 wyświetlający odpowiednią stronę; pozwala to
 wykonać na tekście operacje aktualnie nie dostępne w djview4poliqarp —
 np. wyświetlić tzw. konspekt (ang. *outline*) lub tylko tekst ukryty.
 
-![Zrzut ekranu djview4poliqarp](https://bitbucket.org/jsbien/ilindecsv/wiki/djview-poliqarp-index.png
+![Zrzut ekranu djview4poliqarp](djview-poliqarp-index.png)
 "Program  *djview4poliqarp* - Wyszukiwania za pomocą kwerendy i indeksu, wybór
  pliku z indeksem po kliknięciu na ikonę klucza narzędziowego")
 Program  *djview4poliqarp* - Wyszukiwania za pomocą kwerendy i indeksu, wybór
@@ -57,4 +56,5 @@ Program
 
 
 ***
-* [Powrót do strony głównej](Home.md)
+* [Powrót do strony głównej](Home)
+https://github.com/jsbien/ndt/wiki/doc/djview4poliqarp_pl.pdf
