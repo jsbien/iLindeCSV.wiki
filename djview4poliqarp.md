@@ -33,6 +33,12 @@ egzemplarz djview4 wyświetlający odpowiednią stronę; pozwala to
 wykonać na tekście operacje aktualnie nie dostępne w djview4poliqarp —
 np. wyświetlić tzw. konspekt (ang. *outline*) lub tylko tekst ukryty.
 
+Poniższe zrzuty ekrany mają charakter historyczny, przedstawiają
+wcześniejszą wersję programu - aktualne zrzuty znajduja się w
+prezentacji[Elektroniczne indeksy leksykograficzne i
+djview4poliqarp](https://www.slideshare.net/jsbien/jsb-i-linde181001ipi-117452985)
+.
+
 ![Zrzut ekranu djview4poliqarp](djview-poliqarp-index.png)
 "Program  *djview4poliqarp* - Wyszukiwania za pomocą kwerendy i indeksu, wybór
  pliku z indeksem po kliknięciu na ikonę klucza narzędziowego")
