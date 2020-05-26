@@ -1,15 +1,15 @@
 **Janusz S. Bień: Elektroniczny indeks do słownika Lindego (druga wersja wstępna)**
 * * *
 
-* [Powrót do strony głównej](Home.md)
-* [Przejście do strony następnej](URL.md)
+* [Powrót do strony głównej](Home)
+* [Przejście do strony następnej](URL)
 
 ***
 **Opis wyrażeń hasłowych**
 * * * 
 
 Wyrażenia hasłowe mogą mieć wersje i warianty, które są objaśnione
-niżej, a zapisywane w [identyfikatorze hasła](comment.md) w
+niżej, a zapisywane w [identyfikatorze hasła](comment) w
 komentarzu. Są one używane jeszcze w niewielkim stopniu, częściowo
 eksperymentalnie.
 
@@ -126,5 +126,5 @@ np. `PRZECHACHADZKA` zamiast `przechadzka`, warto w przyszłości
 traktować również jako warianty haseł. Rezerwujemy dla nich numer `9`.
 
 ***
-* [Powrót do strony głównej](Home.md)
-* [Przejście do strony następnej](URL.md)
+* [Powrót do strony głównej](Home)
+* [Przejście do strony następnej](URL)
