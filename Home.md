@@ -138,7 +138,7 @@ nowego indeksu zaczynają się od napisu `Linde600dpi`.
 Aktualnie wszelkie poprawki są nanoszone tylko na indeks do nowych
 skanów.
 
-Historia zmian wariantu podstawowego jest dostępna
+Historia zmian jest dostępna
 [tutaj](https://github.com/jsbien/iLindeCSV/commits/master).
 
 # Zastosowania
