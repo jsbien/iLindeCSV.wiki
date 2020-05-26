@@ -1,8 +1,6 @@
 **Elektroniczne indeksy do słownika Lindego**
 * * *
 
-[TOC]
-
 # Podstawowe informacje
 
 Repozytorium jest przeznaczone dla indeksów do słownika Lindego,
@@ -24,7 +22,7 @@ Elektroniczny indeks stanowi utwór pochodny w stosunku do opracowania:
 > **Indeks *a tergo* do Słownika języka polskiego S. B. Lindego**  
 > Wydawnictwa Uniwersytetu Warszawskiego  
 > Warszawa 1965  
-Dygitalizacja dostępna pod adresem [http://ebuw.uw.edu.pl/publication/339849](http://ebuw.uw.edu.pl/publication/339849) (wcześniej [http://wbl.klf.uw.edu.pl/19/](http://wbl.klf.uw.edu.pl/19/)).  
+Dygitalizacja dostępna pod adresem [http://ebuw.uw.edu.pl/publication/339849](http://ebuw.uw.edu.pl/publication/339849) (wcześniej http://wbl.klf.uw.edu.pl/19/).  
 
 
 > Tworzenie utworów pochodnych jest możliwe dzięki udostępnieniu
@@ -61,6 +59,7 @@ Oznacza to w skrócie:
 # Korzystanie z elektronicznego indeksu
 
 Obecnie najwygodniej korzystać z indeksu za pomocą programu
+[djview4poliqarp](djview4poliqarp.md)
 [djview4poliqarp](djview4poliqarp.md)
 (opracowanego w ramach projektu
 [*Narzędzia dygitalizacji tekstów na potrzeby badań filologicznych*](https://bitbucket.org/jsbien/ndt))
