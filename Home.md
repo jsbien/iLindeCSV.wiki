@@ -59,17 +59,19 @@ Oznacza to w skrócie:
 # Korzystanie z elektronicznego indeksu
 
 Obecnie najwygodniej korzystać z indeksu za pomocą programu
-[djview4poliqarp](djview4poliqarp)
-(opracowanego w ramach projektu
-[*Narzędzia dygitalizacji tekstów na potrzeby badań filologicznych*](https://bitbucket.org/jsbien/ndt))
-przeznaczonego m.in. do przeglądania dygitalizacji drugiego wydania
-słownika Lindego udostępnianej razem z wyszukiwarką przez
-[Katedrę Lingwistyki Formalnej](http://www.klf.uw.edu.pl/)
-[Uniwersytetu Warszawskiego](http://www.uw.edu.pl/) pod adresem
+[djview4poliqarp](djview4poliqarp) (opracowanego w ramach projektu
+[*Narzędzia dygitalizacji tekstów na potrzeby badań
+filologicznych*](https://github.com/jsbien/ndt)) przeznaczonego
+m.in. do przeglądania dygitalizacji drugiego wydania słownika Lindego
+udostępnianej razem z wyszukiwarką przez [Katedrę Lingwistyki
+Formalnej](http://www.klf.uw.edu.pl/) [Uniwersytetu
+Warszawskiego](http://www.uw.edu.pl/); obecnie wyszukiwarka ta jest
+utrzymywana przez [Fundację Języka
+Polskiego](https://www.facebook.com/FundacjaJezykaPolskiego/) pod
+adresem https://szukajwslownikach.uw.edu.pl/, a wspomniana
+dygitalizacja jest bezpośrednio dostępna pod adresem
 
-> [http://korpusy.klf.uw.edu.pl/slownik-lindego/](http://korpusy.klf.uw.edu.pl/).
-
-(adres wkrótce ulegnie zmianie).
+https://djvu.szukajwslownikach.uw.edu.pl/
 
 Indeks może być jednak wykorzystywany do innych celów i w inny sposób.
 
@@ -127,32 +129,17 @@ Każdy wiersz zawiera trzy pola:
 
 Pierwsza wersja indeksu została sporządzona dla udostępnionych w 2010
 r. tzw. [starych
-skanów](http://korpusy.klf.uw.edu.pl/pl/slownik-lindego/) (adres
-wkrótce ulegnie zmianie), których jakość niestety nie była
-zadowalająca. W październiku 2016 r. został udostępniony indeks do
-tzw. [nowych
-skanów](http://korpusy.klf.uw.edu.pl/djvus/linde-t01/index.djvu)
-(adres wkrótce ulegnie zmianie); nazwy nowego indeksu zaczynają się od
-napisu `Linde600dpi`.
+skanów](https://djvu.szukajwslownikach.uw.edu.pl/linde/), których
+jakość niestety nie była zadowalająca. W październiku 2016 r. został
+udostępniony indeks do tzw. [nowych
+skanów](https://djvu.szukajwslownikach.uw.edu.pl/linde-t/); nazwy
+nowego indeksu zaczynają się od napisu `Linde600dpi`.
 
 Aktualnie wszelkie poprawki są nanoszone tylko na indeks do nowych
 skanów.
 
-Indeks dostępny jest [do pobrania](https://bitbucket.org/jsbien/ilindecsv/downloads) w dwóch wariantach w postaci skompresowanych plików o objętości około 1.5 MB każdy:
-
-* Plik uporządkowany w kolejności występowania haseł w indeksie *a
-  tergo*; podhasła indeksu i hasła uznane za błędne są domyślnie ukryte. 
-* Plik uporządkowany według numerów stron słownika, na których występują hasła (uwzględnienie kolejności haseł na stronie jest przewidziane w przyszłości); hasła
-  niezlokalizowane znajdują się na końcu listy.
-
-Wariant uporządkowany w kolejności występowania haseł w indeksie *a
-tergo* jest wariantem podstawowym, a jego najnowsza wersja jest
-dostępna w [repozytorium](https://bitbucket.org/jsbien/ilindecsv/src);
-skompresowane pliki do pobrania będą przygotowywane tylko co jakiś
-czas.
-
 Historia zmian wariantu podstawowego jest dostępna
-[tutaj](https://bitbucket.org/jsbien/ilindecsv/commits/all).
+[tutaj](https://github.com/jsbien/iLindeCSV/commits/master).
 
 # Zastosowania
 
@@ -163,4 +150,4 @@ Historia zmian wariantu podstawowego jest dostępna
 * [Przykładowe zrzuty ekranów](screens)
 
 Zrzuty zostały wykonane dla maszyny wirtualnej dostępnej
-[tutaj](http://teksty.klf.uw.edu.pl/61/).
+[tutaj](https://clarin-pl.eu/dspace/handle/11321/468).
