@@ -135,6 +135,8 @@ udostępniony indeks do tzw. [nowych
 skanów](https://djvu.szukajwslownikach.uw.edu.pl/linde-t/); nazwy
 nowego indeksu zaczynają się od napisu `Linde600dpi`.
 
+Przed skorzystaniem z indeksu należy uaktualnić adresy skanów!
+
 Aktualnie wszelkie poprawki są nanoszone tylko na indeks do nowych
 skanów.
 
