@@ -61,4 +61,4 @@ Program
 
 ***
 * [Powrót do strony głównej](Home)
-https://github.com/jsbien/ndt/wiki/doc/djview4poliqarp_pl.pdf
+
