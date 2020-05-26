@@ -59,7 +59,6 @@ Oznacza to w skrócie:
 # Korzystanie z elektronicznego indeksu
 
 Obecnie najwygodniej korzystać z indeksu za pomocą programu
-[djview4poliqarp](djview4poliqarp.md)
 [djview4poliqarp](djview4poliqarp)
 (opracowanego w ramach projektu
 [*Narzędzia dygitalizacji tekstów na potrzeby badań filologicznych*](https://bitbucket.org/jsbien/ndt))
@@ -111,7 +110,7 @@ Reprezentacja znaków piśmiennych jest zgodna ze standardem
 
 Każdy wiersz zawiera trzy pola:
 
-1. [Wyrażenie hasłowe](full_entry.md), które w ogólnym wypadku może
+1. [Wyrażenie hasłowe](full_entry), które w ogólnym wypadku może
    być wielowyrazowe i zawierać znaki nieliterowe.
 
 2. [Adres wyrażenia hasłowego](URL) w dygitalizacji słownika
@@ -121,7 +120,7 @@ Każdy wiersz zawiera trzy pola:
 
 3. [Komentarz](comment). Komentarz zaczynający się od wykrzyknika
    powoduje ukrycie hasła przez program
-   [djview4poliqarp](djview4poliqarp.md) tzn. jest ono wyświetlane
+   [djview4poliqarp](djview4poliqarp) tzn. jest ono wyświetlane
    dopiero po wyborze odpowiedniej opcji.
 
 # Warianty indeksu
@@ -157,11 +156,11 @@ Historia zmian wariantu podstawowego jest dostępna
 
 # Zastosowania
 
-* [Zastosowania dydaktyczne](didactics.md)
+* [Zastosowania dydaktyczne](didactics)
 
 # Przykłady
 
-* [Przykładowe zrzuty ekranów](screens.md)
+* [Przykładowe zrzuty ekranów](screens)
 
 Zrzuty zostały wykonane dla maszyny wirtualnej dostępnej
 [tutaj](http://teksty.klf.uw.edu.pl/61/).
