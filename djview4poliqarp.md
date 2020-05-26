@@ -35,7 +35,7 @@ np. wyświetlić tzw. konspekt (ang. *outline*) lub tylko tekst ukryty.
 
 Poniższe zrzuty ekrany mają charakter historyczny, przedstawiają
 wcześniejszą wersję programu - aktualne zrzuty znajduja się w
-prezentacji[Elektroniczne indeksy leksykograficzne i
+prezentacji [Elektroniczne indeksy leksykograficzne i
 djview4poliqarp](https://www.slideshare.net/jsbien/jsb-i-linde181001ipi-117452985)
 .
 
