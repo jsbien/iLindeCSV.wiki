@@ -1,8 +1,8 @@
 **Janusz S. Bień: Elektroniczny indeks do słownika Lindego (druga wersja wstępna)**
 * * *
 
-* [Powrót do strony głównej](Home.md)
-* [Powrót do strony poprzedniej](URL.md)
+* [Powrót do strony głównej](Home)
+* [Powrót do strony poprzedniej](URL)
 
 ***
 **Opis komentarzy**
@@ -33,8 +33,8 @@ Identyfikator hasła składa się z następujących członów połączonych
 2. Numer łamu (kolumny) w indeksie *a tergo*.
 3. Numer wiersza w łamie w indeksie *a tergo*.
 4. Numer homonimu w sensie indeksu *a tergo* lub `0`.
-5. Numer wariantu hasła (patrz [opis wyrażeń hasłowych](full_entry.md)).
-6. Numer wersji wariantu hasła (patrz [opis wyrażeń hasłowych](full_entry.md)).
+5. Numer wariantu hasła (patrz [opis wyrażeń hasłowych](full_entry)).
+6. Numer wersji wariantu hasła (patrz [opis wyrażeń hasłowych](full_entry)).
 
 Informacje z indeksu *a tergo* mają następującą postać:
 
@@ -65,5 +65,5 @@ Informacje z indeksu *a tergo* mają następującą postać:
    w innych przypadkach znak `_`.
 
 ***
-* [Powrót do strony głównej](Home.md)
-* [Powrót do strony poprzedniej](URL.md)
+* [Powrót do strony głównej](Home)
+* [Powrót do strony poprzedniej](URL)
