@@ -147,7 +147,7 @@ Historia zmian jest dostępna
 
 # Przykłady
 
-* [Przykładowe zrzuty ekranów](screens)
+* [Przykładowe zrzuty ekranów (starsza wersja programu)](screens)
 
 Zrzuty zostały wykonane dla maszyny wirtualnej dostępnej
 [tutaj](https://clarin-pl.eu/dspace/handle/11321/468).
