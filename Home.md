@@ -120,10 +120,10 @@ Każdy wiersz zawiera trzy pola:
    Formalnej](http://www.klf.uw.edu.pl/) [UW](http://www.uw.edu.pl/);
    **pewna liczba haseł nie ma jeszcze wypełnionego tego pola**.
 
-3. [Komentarz](comment). Komentarz zaczynający się od wykrzyknika
-   powoduje ukrycie hasła przez program
-   [djview4poliqarp](djview4poliqarp) tzn. jest ono wyświetlane
-   dopiero po wyborze odpowiedniej opcji.
+3. [Komentarz](comment). (We wcześniejszej wersji programu
+   [djview4poliqarp](djview4poliqarp) komentarz zaczynający się od
+   wykrzyknika powodował ukrycie hasła przez program, tzn. było ono
+   wyświetlane dopiero po wyborze odpowiedniej opcji.)
 
 # Warianty indeksu
 
