@@ -60,7 +60,7 @@ Oznacza to w skrócie:
 
 Obecnie najwygodniej korzystać z indeksu za pomocą programu
 [djview4poliqarp](djview4poliqarp.md)
-[djview4poliqarp](djview4poliqarp.md)
+[djview4poliqarp](djview4poliqarp)
 (opracowanego w ramach projektu
 [*Narzędzia dygitalizacji tekstów na potrzeby badań filologicznych*](https://bitbucket.org/jsbien/ndt))
 przeznaczonego m.in. do przeglądania dygitalizacji drugiego wydania
