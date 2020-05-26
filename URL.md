@@ -9,8 +9,6 @@
 **Opis adresów**
 ***
 
-[TOC]
-
 # Wykorzystywane dygitalizacje słownika Lindego
 
 Pierwsza wersja indeksu została sporządzona dla udostępnionych w 2010
