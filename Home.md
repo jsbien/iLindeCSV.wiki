@@ -97,7 +97,7 @@ Warszawa, 18-19 września 2014~r.
 >(wcześniej
 >[http://bc.klf.uw.edu.pl/379](http://bc.klf.uw.edu.pl/379))
 
-![Zrzut ekranu djview4poliqarp](https://bitbucket.org/jsbien/ilindecsv/wiki/Przechachadzka_z_komentarzem.png){Program *djview4poliqarp* - porównanie wyszukiwania za pomocą kwerendy i indeksu}
+![Zrzut ekranu djview4poliqarp](https://github.com/jsbien/ilindecsv/wiki/Przechachadzka_z_komentarzem.png){Program *djview4poliqarp* - porównanie wyszukiwania za pomocą kwerendy i indeksu}
 
 # Format indeksu #
 
