@@ -14,7 +14,8 @@ Zrzuty zostały wykonane dla maszyny wirtualnej dostępnej
 
 Czasownik niestanowiący samodzielnego hasła
 
-![Zrzut ekranu djview4poliqarp](https://github.com/jsbien/ilindecsv/wiki/VirtualBox_Debian_Jessie4DjVu_24_02_2017_06_37_36-przys.png "Przysłówek odczasownikowy")
+![Zrzut ekranu djview4poliqarp](https://github.com/jsbien/ilindecsv/wiki/VirtualBox_Debian_Jessie4DjVu_24_02_2017_06_24_25-przys.png "Przysłówek odczasownikowy")
+
 Przysłówek odczasownikowy
 
 ***
